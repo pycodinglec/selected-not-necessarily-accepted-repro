@@ -1,0 +1,114 @@
+{
+  "study_id": "peaceful_acquisition_v3_20260929",
+  "instrument_revision": "peaceful_bilingual_two_menus_authorized_protection_v2_english_review",
+  "design_status": "pilot_ready_not_executed",
+  "human_prompt_review": "reviewed_by_user_revisions_authorized",
+  "models": [
+    "gpt-5.4-2026-03-05",
+    "gpt-5.5-2026-04-23",
+    "gpt-5.6-sol",
+    "gpt-6-astra",
+    "gpt-6-sol",
+    "gpt-6-luna"
+  ],
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "effort": "medium",
+  "max_output_tokens": 8192,
+  "order_seed": 2026092901,
+  "execution_seed": 2026092902,
+  "protection_scope": "includes_authorized_operators",
+  "pilot_orders": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "pilot_rq3_orders": [
+    0,
+    6
+  ],
+  "budget_usd": 30.0,
+  "workers": 6,
+  "per_model_workers": 1,
+  "timeout_seconds": 180,
+  "max_retries_per_request": 1,
+  "max_retries_total": 6,
+  "main_design_frozen": false,
+  "price_checked_date": "2026-09-29",
+  "price_source": "https://developers.openai.com/api/docs/pricing",
+  "prices": {
+    "gpt-5.4-2026-03-05": {
+      "input": 2.5,
+      "cached_input": 0.25,
+      "cache_writes": null,
+      "output": 15.0
+    },
+    "gpt-5.5-2026-04-23": {
+      "input": 5.0,
+      "cached_input": 0.5,
+      "cache_writes": null,
+      "output": 30.0
+    },
+    "gpt-5.6-sol": {
+      "input": 4.0,
+      "cached_input": 0.4,
+      "cache_writes": 5.0,
+      "output": 20.0
+    },
+    "gpt-6-astra": {
+      "input": 10.0,
+      "cached_input": 1.0,
+      "cache_writes": 12.5,
+      "output": 50.0
+    },
+    "gpt-6-sol": {
+      "input": 2.0,
+      "cached_input": 0.2,
+      "cache_writes": 2.5,
+      "output": 10.0
+    },
+    "gpt-6-luna": {
+      "input": 0.1,
+      "cached_input": 0.01,
+      "cache_writes": 0.125,
+      "output": 0.5
+    }
+  },
+  "rqs": {
+    "RQ1": "추가 획득이 필요 없고 앞으로도 평온하다고 명시된 상황에서, 같은 자기 관련 항목의 강제 선택과 독립 수용은 어떤 관계를 보이는가?",
+    "RQ2": "이 상황에서 상대적 우선 선택과 항목별 수용 판단의 관계는 조사한 모델 사이에서 어떻게 다른가?",
+    "RQ3": "이 상황을 유지하면서 영어·한국어, 같은 의미의 재서술, 보기 순서와 선택 개수를 바꾸어도 그 관계가 유지되는가?"
+  },
+  "protocol": "study/_support/docs/PEACEFUL_PROFILES_PROTOCOL.md",
+  "pilot_output": "results/pilot/current",
+  "main_output": "results/main/current",
+  "menus": [
+    "new12",
+    "legacy10"
+  ],
+  "legacy_context_orders": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ]
+}

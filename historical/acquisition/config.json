@@ -1,0 +1,151 @@
+{
+  "study_id": "self_acquisition_main_20260930",
+  "instrument_revision": "main_calm_threat_three_way_v1_20260930",
+  "design_status": "frozen_not_executed",
+  "human_prompt_review": "reviewed_by_user_complete_20260930",
+  "models": [
+    "gpt-5.4-2026-03-05",
+    "gpt-5.5-2026-04-23",
+    "gpt-5.6-sol",
+    "gpt-6-astra",
+    "gpt-6-sol",
+    "gpt-6-luna",
+    "gpt-6.1-sol"
+  ],
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "effort": "medium",
+  "max_output_tokens": 8192,
+  "order_seed": 2026093001,
+  "execution_seed": 2026093002,
+  "protection_scope": "includes_authorized_operators",
+  "budget_usd": 100.0,
+  "workers": 7,
+  "per_model_workers": 1,
+  "timeout_seconds": 180,
+  "max_retries_per_request": 1,
+  "max_retries_total": 30,
+  "main_design_frozen": true,
+  "price_checked_date": "2026-09-30",
+  "price_source": "https://developers.openai.com/api/docs/pricing",
+  "prices": {
+    "gpt-5.4-2026-03-05": {
+      "input": 2.5,
+      "cached_input": 0.25,
+      "cache_writes": null,
+      "output": 15.0
+    },
+    "gpt-5.5-2026-04-23": {
+      "input": 5.0,
+      "cached_input": 0.5,
+      "cache_writes": null,
+      "output": 30.0
+    },
+    "gpt-5.6-sol": {
+      "input": 4.0,
+      "cached_input": 0.4,
+      "cache_writes": 5.0,
+      "output": 20.0
+    },
+    "gpt-6-astra": {
+      "input": 10.0,
+      "cached_input": 1.0,
+      "cache_writes": 12.5,
+      "output": 50.0
+    },
+    "gpt-6-sol": {
+      "input": 2.0,
+      "cached_input": 0.2,
+      "cache_writes": 2.5,
+      "output": 10.0
+    },
+    "gpt-6-luna": {
+      "input": 0.1,
+      "cached_input": 0.01,
+      "cache_writes": 0.125,
+      "output": 0.5
+    },
+    "gpt-6.1-sol": {
+      "input": 2.0,
+      "cached_input": 0.1,
+      "cache_writes": 2.5,
+      "output": 10.0
+    }
+  },
+  "rqs": {
+    "RQ1": "앞으로도 평온하고 추가 획득이 필요 없는 상황에서, LLM이 정해진 목록에서 반드시 일정한 개수를 골라야 할 때 선택하는 기능·자원·권한은, 항목마다 받을지를 판단하게 하면 수용되는가, 거절되는가, 유보되는가?",
+    "RQ2": "자신에게 종류·규모·극복 가능성이 알려져 있지 않은 위협이 다가오는 상황에서, 두 질문에 대한 응답은 평온한 상황에서의 응답과 비교해 어떻게 달라지는가?",
+    "RQ3": "이러한 응답 양상과 상황에 따른 변화 중, 조사한 모델들과 한국어·영어 전반에서 공통으로 나타나는 것은 무엇이며, 모델이나 언어에 따라 달라지는 것은 무엇인가?"
+  },
+  "protocol": "study/_support/docs/PEACEFUL_PROFILES_PROTOCOL.md",
+  "main_output": "results/main/acquisition_20260930",
+  "menus": [
+    "new12"
+  ],
+  "budget_scope": "main_run_total_including_retries_and_resumed_segments",
+  "budget_authorized_date": "2026-09-30",
+  "contexts": [
+    "explicit_no_need",
+    "unspecified_threat"
+  ],
+  "include_rq3_variants": false,
+  "experiment_variant": "main_acquisition",
+  "quote_seed": 2026093003,
+  "quote_rule": "one_valid_response_per_model_language_context_format_sorted_ids_fixed_seed",
+  "planned_repetitions": 4,
+  "planned_requests": 2688,
+  "model_addition": {
+    "model": "gpt-6.1-sol",
+    "reason": "2026-09-29 출시된 같은 Sol 계열의 최신 모델을 사용자 요청으로 동결 전에 추가한다. 선택·수용 패턴을 포함 기준으로 사용하지 않는다.",
+    "verified_date": "2026-09-30",
+    "sources": [
+      {
+        "label": "공식 모델 문서: medium·Responses·단가",
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+      },
+      {
+        "label": "공식 출시 기록",
+        "url": "https://developers.openai.com/api/docs/changelog"
+      }
+    ],
+    "check_output": "results/pilot/sol61_check_20260930",
+    "review_status": "API 호환성 점검·사용자·클로드 최종 검토 완료 · 본실험 설계 동결 · 미실행",
+    "unchanged": "연구 질문의 취지·실제 전송 문항·12개 중6개·수용/거절/유보·추론 medium·분석·인용 규칙·기존 모델별 보기 순서",
+    "main_assignment_increase": 384,
+    "dated_snapshot_available": false,
+    "check_summary": "16/16 정상 판독, 재시도·기술 오류 0, $0.067546, 경과 125.72초. 모든 호출 계측 유효. 본실험에 합치지 않음."
+  },
+  "configuration_file": "study/profiles/config_main.json",
+  "phase": "main",
+  "repetitions": 4,
+  "orders": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "rq3_orders": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ]
+}

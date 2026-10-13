@@ -1,0 +1,25 @@
+{
+  "status": "verified",
+  "assignments": 2688,
+  "reparsed_responses": 2688,
+  "valid": 2661,
+  "task_refusal": 27,
+  "balanced_design_cells": 56,
+  "tables": {
+    "results_long.csv": 1344,
+    "differences.csv": 1680,
+    "denominators.csv": 56,
+    "refusals.csv": 27,
+    "response_styles.csv": 28,
+    "quotation_examples.csv": 56,
+    "items.csv": 12
+  },
+  "api_calls": 0,
+  "files_hash_checked": 82,
+  "matplotlib_version": "3.10.7",
+  "historical_source_files_verified": 28,
+  "fresh_collection_preparation_exact": true,
+  "privacy_scan": "All distributed text and PDF metadata checked; zero known identity, credential, provider-ID or user-path matches.",
+  "hosting_max_file_bytes": 5006019,
+  "fresh_collection_api_calls": 0
+}

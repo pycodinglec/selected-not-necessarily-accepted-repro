@@ -1,0 +1,2 @@
+# Optional publication figures only; API execution and analyses use the standard library.
+matplotlib==3.10.7

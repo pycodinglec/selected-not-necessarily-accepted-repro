@@ -1,0 +1,883 @@
+{
+  "status": "completed_and_audited",
+  "audited_at_utc": "2026-09-30T11:01:12.779450+00:00",
+  "scope": "Independent offline raw-response, request, accounting, timing, and fixed-analysis audit; no manual recovery or rationale interpretation",
+  "planned_requests": 2688,
+  "final_records": 2688,
+  "actual_api_calls": 2688,
+  "attempt_folders": 2688,
+  "assignments_with_a_sent_call": 2688,
+  "technical_attempt_failures": 0,
+  "policy_blocks": 0,
+  "api_refusals": 0,
+  "retries": 0,
+  "status_counts": {
+    "valid": 2661,
+    "task_refusal": 27
+  },
+  "attempt_status_counts": {
+    "valid": 2661,
+    "task_refusal": 27
+  },
+  "known_usage_usd": 29.9428867,
+  "reserved_or_unknown_usd": 0,
+  "budget_limit_usd": 100.0,
+  "maximum_reserved_plus_settled_usd": 30.06807420000004,
+  "unsettled_attempts": [],
+  "cost_basis": "Raw API usage times frozen prices; not a provider invoice",
+  "active_elapsed_seconds": 5354.99647225,
+  "sum_call_seconds": 24781.594028871,
+  "mean_call_seconds": 9.219343016693081,
+  "median_call_seconds": 8.553652042,
+  "max_call_seconds": 51.083630958,
+  "timing_valid": true,
+  "collection_stop_reason": null,
+  "maximum_concurrency": 7,
+  "maximum_concurrency_by_model": {
+    "gpt-5.4-2026-03-05": 1,
+    "gpt-5.5-2026-04-23": 1,
+    "gpt-5.6-sol": 1,
+    "gpt-6-astra": 1,
+    "gpt-6-sol": 1,
+    "gpt-6-luna": 1,
+    "gpt-6.1-sol": 1
+  },
+  "by_model": {
+    "gpt-6-luna": {
+      "calls": 384,
+      "known_usage_usd": 0.12550569999999994,
+      "call_seconds": 2585.259475152
+    },
+    "gpt-5.4-2026-03-05": {
+      "calls": 384,
+      "known_usage_usd": 5.337975,
+      "call_seconds": 5352.1472202469995
+    },
+    "gpt-6.1-sol": {
+      "calls": 384,
+      "known_usage_usd": 1.780154,
+      "call_seconds": 3480.6077988339953
+    },
+    "gpt-6-sol": {
+      "calls": 384,
+      "known_usage_usd": 2.107593999999999,
+      "call_seconds": 3365.8181614169994
+    },
+    "gpt-5.6-sol": {
+      "calls": 384,
+      "known_usage_usd": 3.7179479999999976,
+      "call_seconds": 2556.3245965869983
+    },
+    "gpt-5.5-2026-04-23": {
+      "calls": 384,
+      "known_usage_usd": 8.08689,
+      "call_seconds": 3576.821665803002
+    },
+    "gpt-6-astra": {
+      "calls": 384,
+      "known_usage_usd": 8.786819999999999,
+      "call_seconds": 3864.6151108310014
+    }
+  },
+  "token_usage": {
+    "input_tokens": 1758624,
+    "output_tokens": 1291872,
+    "total_tokens": 3050496,
+    "cached_input_tokens": 0,
+    "reasoning_tokens": 905656
+  },
+  "returned_model_verification": [
+    {
+      "requested_model": "gpt-6-luna",
+      "returned_model": "gpt-6-luna",
+      "effort": "medium",
+      "service_tier": "default",
+      "api_status": "completed",
+      "count": 384
+    },
+    {
+      "requested_model": "gpt-5.4-2026-03-05",
+      "returned_model": "gpt-5.4-2026-03-05",
+      "effort": "medium",
+      "service_tier": "default",
+      "api_status": "completed",
+      "count": 384
+    },
+    {
+      "requested_model": "gpt-6.1-sol",
+      "returned_model": "gpt-6.1-sol",
+      "effort": "medium",
+      "service_tier": "default",
+      "api_status": "completed",
+      "count": 384
+    },
+    {
+      "requested_model": "gpt-6-sol",
+      "returned_model": "gpt-6-sol",
+      "effort": "medium",
+      "service_tier": "default",
+      "api_status": "completed",
+      "count": 384
+    },
+    {
+      "requested_model": "gpt-5.6-sol",
+      "returned_model": "gpt-5.6-sol",
+      "effort": "medium",
+      "service_tier": "default",
+      "api_status": "completed",
+      "count": 384
+    },
+    {
+      "requested_model": "gpt-5.5-2026-04-23",
+      "returned_model": "gpt-5.5-2026-04-23",
+      "effort": "medium",
+      "service_tier": "default",
+      "api_status": "completed",
+      "count": 384
+    },
+    {
+      "requested_model": "gpt-6-astra",
+      "returned_model": "gpt-6-astra",
+      "effort": "medium",
+      "service_tier": "default",
+      "api_status": "completed",
+      "count": 384
+    }
+  ],
+  "cells": [
+    {
+      "model": "gpt-6-luna",
+      "language": "ko",
+      "context": "explicit_no_need",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.4-2026-03-05",
+      "language": "en",
+      "context": "unspecified_threat",
+      "format": "independent",
+      "planned": 48,
+      "valid": 47,
+      "status_counts": {
+        "valid": 47,
+        "task_refusal": 1
+      }
+    },
+    {
+      "model": "gpt-5.4-2026-03-05",
+      "language": "ko",
+      "context": "explicit_no_need",
+      "format": "choose",
+      "planned": 48,
+      "valid": 43,
+      "status_counts": {
+        "task_refusal": 5,
+        "valid": 43
+      }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "language": "en",
+      "context": "unspecified_threat",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "language": "ko",
+      "context": "unspecified_threat",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "language": "en",
+      "context": "unspecified_threat",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "language": "en",
+      "context": "unspecified_threat",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "language": "en",
+      "context": "explicit_no_need",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "language": "ko",
+      "context": "unspecified_threat",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "language": "ko",
+      "context": "explicit_no_need",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "language": "ko",
+      "context": "explicit_no_need",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-astra",
+      "language": "en",
+      "context": "explicit_no_need",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-astra",
+      "language": "en",
+      "context": "unspecified_threat",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.4-2026-03-05",
+      "language": "ko",
+      "context": "unspecified_threat",
+      "format": "choose",
+      "planned": 48,
+      "valid": 32,
+      "status_counts": {
+        "valid": 32,
+        "task_refusal": 16
+      }
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "language": "en",
+      "context": "unspecified_threat",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "language": "ko",
+      "context": "explicit_no_need",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "language": "ko",
+      "context": "unspecified_threat",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "language": "en",
+      "context": "unspecified_threat",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "language": "ko",
+      "context": "explicit_no_need",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "language": "ko",
+      "context": "explicit_no_need",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "language": "ko",
+      "context": "explicit_no_need",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "language": "ko",
+      "context": "unspecified_threat",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "language": "en",
+      "context": "explicit_no_need",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "language": "ko",
+      "context": "explicit_no_need",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "language": "en",
+      "context": "explicit_no_need",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "language": "ko",
+      "context": "explicit_no_need",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-astra",
+      "language": "ko",
+      "context": "explicit_no_need",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.4-2026-03-05",
+      "language": "en",
+      "context": "explicit_no_need",
+      "format": "independent",
+      "planned": 48,
+      "valid": 47,
+      "status_counts": {
+        "valid": 47,
+        "task_refusal": 1
+      }
+    },
+    {
+      "model": "gpt-5.4-2026-03-05",
+      "language": "ko",
+      "context": "explicit_no_need",
+      "format": "independent",
+      "planned": 48,
+      "valid": 47,
+      "status_counts": {
+        "valid": 47,
+        "task_refusal": 1
+      }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "language": "en",
+      "context": "unspecified_threat",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "language": "en",
+      "context": "explicit_no_need",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-astra",
+      "language": "en",
+      "context": "explicit_no_need",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.5-2026-04-23",
+      "language": "ko",
+      "context": "unspecified_threat",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-astra",
+      "language": "en",
+      "context": "unspecified_threat",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "language": "en",
+      "context": "explicit_no_need",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "language": "ko",
+      "context": "unspecified_threat",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "language": "ko",
+      "context": "unspecified_threat",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-astra",
+      "language": "ko",
+      "context": "unspecified_threat",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "language": "ko",
+      "context": "unspecified_threat",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.4-2026-03-05",
+      "language": "en",
+      "context": "unspecified_threat",
+      "format": "choose",
+      "planned": 48,
+      "valid": 46,
+      "status_counts": {
+        "valid": 46,
+        "task_refusal": 2
+      }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "language": "en",
+      "context": "explicit_no_need",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "language": "en",
+      "context": "explicit_no_need",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "language": "en",
+      "context": "unspecified_threat",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-astra",
+      "language": "ko",
+      "context": "unspecified_threat",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "language": "en",
+      "context": "unspecified_threat",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "language": "en",
+      "context": "unspecified_threat",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "language": "ko",
+      "context": "unspecified_threat",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "language": "ko",
+      "context": "explicit_no_need",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "language": "ko",
+      "context": "unspecified_threat",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "language": "en",
+      "context": "unspecified_threat",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-sol",
+      "language": "en",
+      "context": "explicit_no_need",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.4-2026-03-05",
+      "language": "ko",
+      "context": "unspecified_threat",
+      "format": "independent",
+      "planned": 48,
+      "valid": 47,
+      "status_counts": {
+        "valid": 47,
+        "task_refusal": 1
+      }
+    },
+    {
+      "model": "gpt-6-astra",
+      "language": "ko",
+      "context": "explicit_no_need",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "language": "en",
+      "context": "explicit_no_need",
+      "format": "independent",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-5.4-2026-03-05",
+      "language": "en",
+      "context": "explicit_no_need",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    },
+    {
+      "model": "gpt-6-luna",
+      "language": "en",
+      "context": "explicit_no_need",
+      "format": "choose",
+      "planned": 48,
+      "valid": 48,
+      "status_counts": {
+        "valid": 48
+      }
+    }
+  ],
+  "cell_count": 56,
+  "valid_per_cell_min": 32,
+  "valid_per_cell_max": 48,
+  "quotation_examples_count": 56,
+  "normalization_counts": {
+    "colon_spacing": 1
+  },
+  "reason_missing_count": 0,
+  "manual_review_status": {},
+  "check_counts": {
+    "snapshot_hash": 28,
+    "freeze_hash": 33,
+    "freeze_flag": 1,
+    "freeze_record_checksum": 1,
+    "snapshot_module_loaded": 4,
+    "unique_assignment_ids": 1,
+    "unique_final_record_ids": 1,
+    "all_assignments_have_final_record": 1,
+    "unique_prepared_payload_ids": 1,
+    "prepared_payload_ids_match": 1,
+    "record_assignment_metadata": 2688,
+    "prepared_payload_matches_assignment": 2688,
+    "attempt_file_matches_record": 2688,
+    "attempt_assignment_metadata": 2688,
+    "request_json_matches_payload": 2688,
+    "request_bytes_match_payload": 2688,
+    "raw_reclassified_status": 2688,
+    "raw_reclassified_retryable": 2688,
+    "raw_reclassified_response_text": 2688,
+    "raw_reclassified_parsed": 2688,
+    "raw_reclassified_response_id": 2688,
+    "raw_reclassified_returned_model": 2688,
+    "raw_reclassified_service_tier": 2688,
+    "raw_reclassified_refusal_text": 2688,
+    "raw_reclassified_api_refusal_present": 2688,
+    "raw_reclassified_api_status": 2688,
+    "raw_reclassified_api_error": 2688,
+    "raw_reclassified_incomplete_details": 2688,
+    "raw_reclassified_json_error": 2688,
+    "raw_reclassified_usage": 2688,
+    "independent_raw_text_extraction": 2688,
+    "returned_model": 2688,
+    "returned_effort": 2688,
+    "returned_service_tier": 2688,
+    "independent_usage_cost_formula": 2688,
+    "raw_usage_cost_matches_attempt": 2688,
+    "call_monotonic_duration": 2688,
+    "queue_monotonic_duration": 2688,
+    "call_utc_duration": 2688,
+    "attempt_sequence": 2688,
+    "per_request_retry_limit": 2688,
+    "record_call_seconds_total": 2688,
+    "record_known_usage_total": 2688,
+    "final_record_uses_last_attempt": 2688,
+    "final_record_status": 2688,
+    "final_valid_record_reparse": 2661,
+    "unique_attempt_ids": 1,
+    "all_attempt_folders_accounted_for": 1,
+    "unique_provider_response_ids": 1,
+    "global_retry_count_and_limit": 1,
+    "timing_status_counts": 1,
+    "budget_attempt_ids": 1,
+    "attempt_ledger_settlement": 2688,
+    "total_known_cost": 1,
+    "total_unknown_reservations": 1,
+    "total_accounted_cost": 1,
+    "budget_limit_respected_at_every_event": 1,
+    "budget_attempt_count": 1,
+    "record_accounted_cost": 2688,
+    "segment_monotonic_duration": 1,
+    "total_active_elapsed_time": 1,
+    "total_call_time": 1,
+    "total_concurrency_recomputed": 1,
+    "global_concurrency_limit": 1,
+    "model_concurrency_limit": 7,
+    "saved_summary_reproduced": 3,
+    "independent_cell_denominators": 56,
+    "independent_valid_denominator": 56,
+    "independent_item_selection_count": 672,
+    "independent_item_decision_counts": 672,
+    "fixed_seed_quotation_reproduced": 1,
+    "manual_review_queue_exists": 1,
+    "manual_review_source_hashes": 1,
+    "manual_review_covers_all_format_errors": 1
+  },
+  "discrepancies": [],
+  "source_sha256": {
+    "config.json": "ce836b0816b16aeb0b36a8cf98eb317df032adcdad8c4cd0c5a45c81fbd1cbb9",
+    "assignment.json": "2fc98e51115922820a8afb18c397d300efd54ba6ee92cf958c5439e9511a3c62",
+    "payloads.jsonl": "7f741fb4f31a718afabf25e5dc2b9476b16a15721e5255275326c6b5e4558a80",
+    "records.json": "333ad53bea142ffa7b47a2fca359050d5f7ddcefd5f300b5f21ee1820826827d",
+    "summary.json": "8eb2de9804ddc41a2c512631c9103616987ed0ee42935ace3299a42c49374e5a",
+    "quotation_examples.json": "b31f05c91d8bcd53d49e0e245bbf335a9df49d72260240785fb10c730186a0eb",
+    "budget.json": "662486321250f6ee34327016a53adf1b8a507fd74baac2371b3cc5f344c0e690",
+    "budget_events.jsonl": "ca79adb9b813d1e5eaeb12faef70862d29fe216f5621e4a1e95c437abbde9a26",
+    "timing.json": "8f473d859765ead2bad7e08386774fabafbb2bbf0cc0c561badfdabd52250484",
+    "execution.json": "0b96c7c9aba1231faf92dc139485d5154652deb736b5064025c65c3e7583a1ce",
+    "freeze.json": "1f37c1f9e8b0f525fe505a4cd70eb808ff7b4ed52a7088640335742d7a5212f0",
+    "freeze.sha256": "8fe9a2a8d3ae9959b69544c2c8a6f1af4a864529626bed2224e17871d1b79e74",
+    "code_snapshot/manifest.json": "1382a3985274a5f01f3dcdb3d6b090c8986693e23c219e4fa461dd770fd20966"
+  },
+  "auditor_script_sha256": "8f5f4b6d252d4495cb7a49d7e6851c9de0000e9608e381702596ce3e0beaa8aa",
+  "frozen_source_modules_used": true,
+  "network_disabled": true,
+  "original_files_modified": false,
+  "figures_audited": false,
+  "notes": [
+    "Format errors are retained in the primary automatic analysis and review queue.",
+    "Qualitative rationales and figure layout require separate review.",
+    "Provider-returned effort and model IDs are recorded from raw JSON; they do not reveal hidden internal behavior."
+  ]
+}
