@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the SAC 2027 paper when using these data or scripts. To identify the exact package, include the v1.0 release URL."
+type: software
+title: "Reproducibility package for Selected Is Not Necessarily Accepted: How Language Models' Responses to Offers Differ Between Fixed-Quota Selection and Item-wise Judgment"
+version: "1.0"
+date-released: "2026-12-10"
+repository-code: "https://github.com/pycodinglec/selected-not-necessarily-accepted-repro"
+url: "https://github.com/pycodinglec/selected-not-necessarily-accepted-repro/releases/tag/v1.0"
+authors:
+  - given-names: Kyuho
+    family-names: Lee
+  - given-names: Minseok
+    family-names: Hur
+  - given-names: Moohong
+    family-names: Min
+preferred-citation:
+  type: conference-paper
+  title: "Selected Is Not Necessarily Accepted: How Language Models' Responses to Offers Differ Between Fixed-Quota Selection and Item-wise Judgment"
+  authors:
+    - given-names: Kyuho
+      family-names: Lee
+    - given-names: Minseok
+      family-names: Hur
+    - given-names: Moohong
+      family-names: Min
+  collection-title: "The 42nd ACM/SIGAPP Symposium on Applied Computing (SAC '27)"
+  year: 2027
+  status: in-press
+  doi: "10.1145/3863959.3873373"

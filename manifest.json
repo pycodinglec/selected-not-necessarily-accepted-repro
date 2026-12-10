@@ -1,5 +1,5 @@
 {
-  "purpose": "Anonymous main-study evidence, byte-identical historical source snapshot, and offline/fresh-collection reproducibility.",
+  "purpose": "SAC 2027 reproducibility package v1.0 with main-study evidence, the historical source snapshot and offline verification tools.",
   "source_hashes": {
     "results/main/acquisition_20260930/code_snapshot/study/profiles/rq1.py": "a2fb3ea4e16f1cca91ed2e604edf3f8887810b909ec504dd807e2ac12f9bf63c",
     "results/main/acquisition_20260930/code_snapshot/study/profiles/rq2.py": "977030cfde37e843a290c14c4e151454c30c3c2d13497846ee1137635410cf91",
@@ -50,7 +50,7 @@
     "rq_modules": "Derived main-study-only copies; parser/statistical function bodies unchanged. See analysis_provenance.",
     "renderer": "Package-relative renderer uses the approved full model headings, model order and Figure 1 interval legend, preserving every scientific coordinate/interval/bar width. Supplied English scatter and both judgment PDFs/PNGs are the exact approved manuscript assets. Re-rendering may have typographic/rasterization differences.",
     "quotes": "Original seeded assignment IDs and full selected response/reason text retained.",
-    "omitted": "Private coordination and author/institution details, credentials, Git history, original transport envelopes, provider IDs and compiled caches. Historical source branches remain byte-identical to preserve original hashes; pilot datasets are excluded.",
+    "omitted": "Private correspondence, account details, credentials, original transport envelopes, provider IDs, compiled caches and pilot datasets are excluded. The release credits the paper authors. The historical source snapshot is unchanged.",
     "records_excluded_top_level": [
       "model",
       "language",
@@ -62,7 +62,8 @@
   },
   "files": {
     ".gitignore": "e0899ee99dc152ae6dfa30578a6dd27551734dd07bb98830770435023580fd44",
-    "README.md": "8b6c9ed4a366c5451dc99f7bbbf2172fcf7323231437e41ca2b7d9f6cf38cf2f",
+    "CITATION.cff": "edb4f073fe36021b4f38723775fdae999cdb6d4b60f16979102e3908699cca88",
+    "README.md": "2d278ff53c2fe865862a30d85787ffe8d3c39913d24fba51840473391a7c1a57",
     "analysis/__init__.py": "b73e2de8b8bd43499c95d9d2851e0d93b6d467925a40209cc6b550a5d29358f4",
     "analysis/make_figures.py": "2d87c3b27c1e9d3b65a1de86972102b3ae40146b1e5dd7e500e87148a8cedbab",
     "analysis/prompts/rq1.md": "0a0f20d1d91b1f9e8dad304c8583f66c3c4d6bfd4b7ce9fd9db8fbe196a7463c",
@@ -124,7 +125,7 @@
     "historical/code_snapshot/study/profiles/rq3.py": "36fcd37e43abb4084e830113ebf257f5eb8ecea8d86f8713c35013ba9f6ea8db",
     "historical/code_snapshot/study/profiles/run.py": "ef3ead79d2c08b23439c08d875cf6bfc04b5909557dae0e3ab026728e6954f64",
     "historical/source_hashes.json": "ae1fc38afbd757e9392bb547fd409728b21cd952fc3be8dae600dcfdbf3849a8",
-    "index.html": "03e19e15a1cc2489bc16dcc2eff66657cd977111597deef41c45640497964c56",
+    "index.html": "355b50d75689d7fc3e2fb34440032d9f9c83bfd3b23ad25f3968a767ea899720",
     "reproduce.py": "28d8f35f6529ebc179c770fa0a6f0ef803f982e02c1e462a3ea0e6281c0d32b5",
     "results/denominators.csv": "a9ef5b74a6cc77898bf045c4acf1cdbf4484991537f11884cd015e35e644a0d5",
     "results/differences.csv": "3c8bb5db0e209a40f8dec1ae5a089b83d5d7ac196f89683cd706aacee4e50fbf",

@@ -1,8 +1,20 @@
 # Selected Is Not Necessarily Accepted: How Language Models’ Responses to Offers Differ Between Fixed-Quota Selection and Item-wise Judgment
 
-Reproducibility package for the main study of fixed-quota selection and item-wise Accept/Reject/Defer judgments in language models. Start with **index.html** for figures and tables; it opens directly without a web server.
+**Kyuho Lee, Minseok Hur, and Moohong Min** · SAC 2027 · [Paper DOI](https://doi.org/10.1145/3863959.3873373)
+
+[Download v1.0](https://github.com/pycodinglec/selected-not-necessarily-accepted-repro/releases/download/v1.0/sac2027-623-repro-v1.0.zip) · [Release notes and checksum](https://github.com/pycodinglec/selected-not-necessarily-accepted-repro/releases/tag/v1.0) · [Citation metadata](CITATION.cff)
+
+This package reproduces the main study of fixed-quota selection and item-wise Accept/Reject/Defer judgments in language models. Extract the ZIP and open **index.html** locally to explore the figures and tables. No web server is needed.
 
 The study contains **2,688 independent API calls**, of which **2,661 provided the requested selections or item-wise judgments and 27 were task refusals**. Seven model IDs were crossed with Korean/English, peaceful/unknown-threat scenarios, and exactly-six selection/list-presented Accept–Reject–Defer judgments. Each of the 56 cells had 48 planned calls: four seeded base permutations, each with twelve cyclic rotations. Collection took place on 2026-09-30.
+
+## How to cite
+
+Please cite the paper when using the data or scripts.
+
+> Kyuho Lee, Minseok Hur, and Moohong Min. 2027. Selected Is Not Necessarily Accepted: How Language Models' Responses to Offers Differ Between Fixed-Quota Selection and Item-wise Judgment. In *The 42nd ACM/SIGAPP Symposium on Applied Computing (SAC ’27)*. https://doi.org/10.1145/3863959.3873373
+
+To identify the exact materials used in an analysis, also cite [release v1.0](https://github.com/pycodinglec/selected-not-necessarily-accepted-repro/releases/tag/v1.0). The DOI above identifies the paper.
 
 ## Verify and reproduce the existing observations
 
@@ -36,7 +48,7 @@ This additionally writes PDF/PNG figures into `reproduced/figures/`. The supplie
 | Offline reproduction | `reproduce.py` | All tables in `results/` |
 | Final paper figures | `analysis/make_figures.py` | `results/figures/` |
 
-- The UTF-8 chunks in `data/assignment_parts/` (concatenated in filename order) contains every exact prompt, offer order, and letter-to-item mapping. `data/prompts_en.md` and `data/prompts_ko.md` give four readable examples per language.
+- The UTF-8 chunks in `data/assignment_parts/` (concatenated in filename order) contain every exact prompt, offer order, and letter-to-item mapping. `data/prompts_en.md` and `data/prompts_ko.md` give four readable examples per language.
 - `data/records.json` retains **all response texts, original analysis statuses and parsed responses**, including refusals. Provider headers, account metadata, transport envelopes and provider request/response IDs are omitted. Local experimental IDs are retained to link observations.
 - `settings.json` records the exact evaluated model IDs, request settings, seeds and original research questions. The English RQs are in the paper.
 - `results/` includes all item rates and intervals, differences, task-specific denominators, refusals, list-level response styles, fixed-seed quotations and bilingual item wording. Logical `summary.json` pointers in the difference table resolve in `reproduced/` after the command runs.
@@ -67,8 +79,8 @@ python3 -B collect.py --output fresh_replication --execute --budget-usd 100
 
 No paid requests were made when preparing this package. The preserved client uses the prices recorded on 2026-09-30 for its cost accounting. Check current prices and model availability before authorizing a new collection; that historical accounting is not a current provider price guarantee. The original model IDs and payloads are preserved, but later availability and stochastic outputs prevent guaranteed response identity. New observations are saved separately and never replace the study data. The original collection runner also remains available under `historical/code_snapshot/study/profiles/run.py`; the portable wrapper adds no new RQ logic.
 
-## Historical evidence and anonymization
+## Historical evidence and data privacy
 
 `historical/code_snapshot/` contains all 28 manifest-listed source, configuration, prompt, protocol and test files exactly as frozen. `historical/acquisition/` preserves the original design freeze JSON/hash, final configuration, preparation record, independent execution audit, fixed-seed quotation examples and exact assignment/payload bytes (split into UTF-8 chunks to fit the anonymous host's per-file limit). `historical/source_hashes.json` also records the original full records and summary hashes. The large original transport envelopes are excluded: public `data/records.json` retains every original response text, local observation ID, status and parsed result, with provider IDs, response headers and account metadata omitted. Thus the historical hashes identify original local files, while the distributed manifest separately identifies the public anonymized projection. They are not claimed to be the same file.
 
-The package contains only main-study evidence, acquisition/analysis code, generated results/figures and this usage documentation. Private coordination, author details, institutional information, credentials, Git history, historical pilot outputs and compiled caches are excluded. Historical pilot-related branches remain in the byte-identical source snapshot to preserve its original hashes; they are not part of the reported dataset. No public URL or additional copyright license is asserted before publication of this candidate.
+The release includes the paper citation and author names. Private correspondence, account metadata, credentials, pilot outputs and compiled caches are excluded. The frozen source snapshot retains its original pilot-related code for verification. Only main-study observations enter the reported results.

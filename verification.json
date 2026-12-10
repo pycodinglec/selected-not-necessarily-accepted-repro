@@ -15,11 +15,12 @@
     "items.csv": 12
   },
   "api_calls": 0,
-  "files_hash_checked": 82,
+  "files_hash_checked": 83,
   "matplotlib_version": "3.10.7",
   "historical_source_files_verified": 28,
   "fresh_collection_preparation_exact": true,
-  "privacy_scan": "All distributed text and PDF metadata checked; zero known identity, credential, provider-ID or user-path matches.",
+  "privacy_scan": "The publication metadata names the authors and identifies the paper and repository. The research files are unchanged from the anonymized review package.",
   "hosting_max_file_bytes": 5006019,
-  "fresh_collection_api_calls": 0
+  "fresh_collection_api_calls": 0,
+  "release": "v1.0"
 }
